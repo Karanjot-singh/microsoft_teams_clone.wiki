@@ -9,11 +9,14 @@ It implements the following features of the original app
   * [Online Messaging](https://www.microsoft.com/en-in/microsoft-teams/online-meetings)    
     Instantly go from group chat to video conference with the touch of a button.
   * [Collaborate](https://www.microsoft.com/en-in/microsoft-teams/online-meetings)    
-    Easily find, share files in real time, in chat to keep the work on :)
+    Easily find, share files in real-time, in chat to keep the work on :)
 
 ## Feature List
 
 ## Coding Style & Conventions
+
+  * This application follows the [Effective Dart: Style](https://dart.dev/guides/language/effective-dart/style) & the repository is 
+    maintained following [Agile Methodologies](https://www.atlassian.com/agile) and [Gitflow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
 
 ## Project Setup
 
