@@ -6,7 +6,7 @@ Thanks for your interest in contributing to this project.
 2. Download/Install latest [VS Code](https://code.visualstudio.com/download) or [Android Studio](https://developer.android.com/studio/?gclid=EAIaIQobChMI8fX3n5Lb6AIVmH8rCh24JQsxEAAYASAAEgL4L_D_BwE&gclsrc=aw.ds#downloads).
 
 ## Project Setup
-Refer [Project Setup]()
+Refer [Project Setup](https://github.com/Karanjot-singh/microsoft_teams_clone/wiki/)
 
 ## Instructions for making a code change
 
