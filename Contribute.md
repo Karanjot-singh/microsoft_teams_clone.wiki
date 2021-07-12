@@ -5,12 +5,8 @@ Thanks for your interest in contributing to this project.
 1. Good internet connectivity is required as this project uses third party libraries which will be needed to build the app.
 2. Download/Install latest [VS Code](https://code.visualstudio.com/download) or [Android Studio](https://developer.android.com/studio/?gclid=EAIaIQobChMI8fX3n5Lb6AIVmH8rCh24JQsxEAAYASAAEgL4L_D_BwE&gclsrc=aw.ds#downloads).
 
-## Installation
-
-Please follow these steps for initial setup of the project on your local machine.
-
-1. [fork and clone](https://docs.github.com/en/get-started/quickstart/fork-a-repo#platform) this repo. This will create a new folder named `microsoft_teams_clone`.
-2. Follow all the steps from 
+## Project Setup
+Refer [Project Setup]()
 
 ## Instructions for making a code change
 
