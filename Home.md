@@ -1,14 +1,14 @@
 ## Welcome to Microsoft Teams Wiki
 
 Microsoft Teams Clone is a Video conference application with a rich integrated chat experience, to connect with friends,family & colleagues.
-Developed as a redesign of Microsoft Teams during my menteeship at [Microsoft Engage 2021].(https://microsoft.acehacker.com/engage2021/index.html)
+Developed as a redesign of Microsoft Teams during my menteeship at [Microsoft Engage 2021](https://microsoft.acehacker.com/engage2021/index.html)
 
 ## Coding Style & Conventions
 
   * This application follows the [Effective Dart: Style](https://dart.dev/guides/language/effective-dart/style) & the repository is 
     maintained following [Agile Methodologies](https://www.atlassian.com/agile) and [Gitflow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
 ## Overview of the codebase
-Please refer to the [Codebase overview wiki page](https://github.com/Karanjot-singh/microsoft_teams_clone/wiki#coding-style--conventions) for detailed explanation.
+  * Please refer to the [Codebase overview wiki page](https://github.com/Karanjot-singh/microsoft_teams_clone/wiki#coding-style--conventions) for detailed explanation.
 
 ## Project Setup
 
@@ -56,4 +56,10 @@ flutter packages get
 flutter run 
 ```
 
-## Setup Stream Chat
+## Setup Stream Chat SDK
+- Sign up for an account [here](https://getstream.io/chat/)
+- Follow the guide [here](https://getstream.io/chat/flutter/tutorial/#flutter-chat-sdk-setup)
+- Login to your dashboard and configure your project.
+
+## Setup Google Firebase
+- Please refer to the [Official guide](https://firebase.google.com/docs/flutter/setup?platform=ios) here.
