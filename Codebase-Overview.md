@@ -1,8 +1,13 @@
 ## Codebase Overview
 
+### Overview
+1. A bridge has been created to connect the firebase auth and generate an object of User Internal class to generate devtokens for StreamChat SDK
+2. 
+
+
 ### Directory Structure of /lib
 1. A good, structured catalogue of projects and relevant resources proofs design-processes and teamwork, speed-ups designer’s work. It helps new employees to natively understand the catalogue. It also allows separate accesses for security issues.
-2. In order to develop a scalable application that can be **extended to ios, web, and desktop using flutter cross-platform**, I have maintained a clean directory structure in line with Agile methodologies as follows:
+2. In order to develop a scalable application that can be **extended to ios, web, and desktop using flutter cross-platform**, I have maintained a clean directory structure in line with **Agile methodologies** as follows:
 
 (Self-explanatory / Internal files are not mentioned.)
 
