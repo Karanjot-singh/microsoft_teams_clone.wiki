@@ -7,6 +7,7 @@ Developed as a redesign of Microsoft Teams during my menteeship at [Microsoft En
 
   * This application follows the [Effective Dart: Style](https://dart.dev/guides/language/effective-dart/style) & the repository is 
     maintained following [Agile Methodologies](https://www.atlassian.com/agile) and [Gitflow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
+- A line limit of **80 characters** is followed for comments and dart code
 ## Overview of the codebase
   * Please refer to the [Codebase overview wiki page](https://github.com/Karanjot-singh/microsoft_teams_clone/wiki/Codebase-Overview) for detailed explanation.
 
