@@ -1,9 +1,26 @@
 ## Codebase Overview
 
 ### Overview
-1. A bridge has been created to connect the firebase auth and generate an object of User Internal class to generate devtokens for StreamChat SDK
-![Client](https://user-images.githubusercontent.com/55680995/125423195-bef102f1-12c4-4adb-b53f-b072351ab961.png)
-2. 
+1. A bridge has been created to connect the firebase auth &  StreamChat SDK
+
+![Client](https://user-images.githubusercontent.com/55680995/125423195-bef102f1-12c4-4adb-b53f-b072351ab961.png) 
+
+2. There are three important things to notice that are common to all Flutter application using StreamChat:
+
+> * The Dart API client is initialized with your API Key
+> * The current user is set by calling connectUser on the client
+> * The client is then passed to the top-level StreamChat widget
+
+3. The top level StreamChatClient is returned in ```home_page.dart```, StreamChat is an inherited widget and must be the parent of all Chat related widgets, we will cover later how you can leverage the inherited widget APIs to build more advanced customizations to your application.
+
+4. A channel contains messages and a list of members who are permanently associated with the channel and a list of watchers currently watching the channel.
+
+5. The `ChannelListPage` widget retrieves the list of channels based on a custom query and ordering using the `ChannelsBloc` inherited widget
+
+6. To add data persistence `ChatPersistenceClient` is extended and passed as an instance to the `StreamChatClient`.
+
+7. To read more, Please refer to the [tutorial](https://getstream.io/chat/flutter/tutorial/#flutter-chat-sdk-setup) for steps.
+
 
 
 ### Directory Structure of /lib
