@@ -2,6 +2,7 @@
 
 ### Overview
 1. A bridge has been created to connect the firebase auth and generate an object of User Internal class to generate devtokens for StreamChat SDK
+![Client](https://user-images.githubusercontent.com/55680995/125423195-bef102f1-12c4-4adb-b53f-b072351ab961.png)
 2. 
 
 
